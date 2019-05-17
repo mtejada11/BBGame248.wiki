@@ -2,7 +2,7 @@
 
 BBGame248 is handheld game device that consists of an Arduino Nano processor board, an LED matrix display, four input buttons and a piezoelectric speaker. This device can be programmed using the Arduino IDE. This GitHub repository contains the BBGame248Lib library that can be used for programming this device, and it also contains a Space Invaders-like game.
 
-![BBGame248 build diagram](https://github.com/mtejada11/BBGame248/raw/doc/Build/BBGame248.png)
+![BBGame248 build diagram](https://github.com/mtejada11/BBGame248/blob/master/Build/BBGame248.png?raw=true)
 *Diagram of BBGame248 assembled on breadboard*
 
 # BBGam248 Arduino Library
