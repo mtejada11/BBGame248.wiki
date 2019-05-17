@@ -69,8 +69,8 @@ Class that simplifies the use of the pushbuttons on the BBGame248 board.
 | --- | --- |
 | `BTN1` | First button on left side of BBGame248 board. |
 | `BTN2` | Second on left side of BBGame248 board. |
-| `BTN4` | Button on top right side of BBGame248 board. |
-| `BTN3` | Button on bottom right side of BBGame248 board. |
+| `BTN3` | Button on top right side of BBGame248 board. |
+| `BTN4` | Button on bottom right side of BBGame248 board. |
 
 ## Public Methods
 
